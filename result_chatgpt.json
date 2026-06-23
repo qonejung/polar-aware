@@ -1,0 +1,112 @@
+{
+    "overall_summary": "The article exhibits a moderate level of polarization-related framing. Its central narrative emphasizes the tension between young protesters who feel unfairly labeled as far-right and the influence of conspiracy-oriented actors within the protest movement. While the article includes multiple perspectives and acknowledges internal diversity among participants, it repeatedly relies on emotionally charged labels and conflict-oriented descriptions, producing moderate symptoms of destructive polarization rather than highly aggressive polarization.",
+    "critical_reading_points": "Readers should be cautious about emotionally loaded labels such as 'far-right,' 'spies,' 'witch-hunt,' and 'hate speech,' which can shape perceptions before evidence is evaluated. The article generally recognizes that protesters are not a uniform group, but it also highlights extreme actors and conflicts, which may draw disproportionate attention to the most confrontational elements. Readers should distinguish between descriptions of specific participants and broader claims about entire groups, and should note where subjective perceptions are presented alongside factual reporting.",
+    "symptom_1_breakdown_of_communication": {
+        "score_1_to_5": 3,
+        "justification": "The article contains several examples of participants being treated as illegitimate or unwelcome, including accusations of being 'spies' and exclusion of dissenting voices. However, the article itself largely critiques these dynamics rather than endorsing them.",
+        "evidence_and_rewrites": [
+            {
+                "quote": "\"hunted down as a spy (fracas)\"",
+                "why_this_quote_matters": "The phrase suggests that individuals holding different views cannot safely participate, implying a breakdown of trust and open dialogue within the protest space.",
+                "how_it_could_be_rephrased": "Describe concerns about suspicion and social pressure without implying organized persecution.",
+                "example_neutral_rewrite": "\"concerned that participants with different views might be viewed with suspicion\""
+            },
+            {
+                "quote": "\"those who tried to restrain this at the scene were branded as 'spies (fracas).\"",
+                "why_this_quote_matters": "Labeling dissenters as spies delegitimizes disagreement and discourages discussion or compromise.",
+                "how_it_could_be_rephrased": "Attribute the disagreement without assigning a stigmatizing identity.",
+                "example_neutral_rewrite": "\"those who objected to the slogans were accused of having ulterior motives\""
+            },
+            {
+                "quote": "\"You’re from Daejinyeon (Korean Federation of Progressive University Students), right? Get out.\"",
+                "why_this_quote_matters": "The statement explicitly excludes someone from participation based on perceived affiliation rather than engaging with their views.",
+                "how_it_could_be_rephrased": "Report the conflict while avoiding exclusionary language.",
+                "example_neutral_rewrite": "\"Some participants challenged another person's presence because of a perceived political affiliation.\""
+            }
+        ]
+    },
+    "symptom_2_discrediting_information": {
+        "score_1_to_5": 2,
+        "justification": "The article contains limited evidence of information being dismissed as inherently unreliable. It references concerns about election fraud theories and media framing, but it does not systematically argue that all opposing information sources are illegitimate.",
+        "evidence_and_rewrites": [
+            {
+                "quote": "\"the atmosphere—which initially labeled their anger over the breach of 'procedural fairness' simply as a 'backlash from far-right forces'\"",
+                "why_this_quote_matters": "The quote suggests that some viewpoints were dismissed through political labeling rather than examined on their merits.",
+                "how_it_could_be_rephrased": "Acknowledge that observers interpreted the protests differently without implying wholesale dismissal.",
+                "example_neutral_rewrite": "\"the atmosphere in which some observers characterized the protests primarily as a reaction from far-right groups\""
+            },
+            {
+                "quote": "\"the coverage focused so much on those demanding an election fraud investigation or the reinstatement of the former president\"",
+                "why_this_quote_matters": "The criticism implies that media attention may have narrowed public understanding of the protest, potentially sidelining other perspectives.",
+                "how_it_could_be_rephrased": "Present it as a concern about emphasis rather than distortion.",
+                "example_neutral_rewrite": "\"the coverage emphasized participants calling for an election fraud investigation or the former president's return\""
+            }
+        ]
+    },
+    "symptom_3_erasure_of_complexities": {
+        "score_1_to_5": 2,
+        "justification": "The article generally acknowledges complexity, repeatedly distinguishing between different groups within the protests. Some passages simplify the conflict into competing camps, but nuance is present throughout much of the reporting.",
+        "evidence_and_rewrites": [
+            {
+                "quote": "\"common-sense outrage over the infringement of voting rights is entangled with the far-right political circles' desire to use it as fuel for election fraud conspiracy theories\"",
+                "why_this_quote_matters": "The framing separates actors into relatively clear moral categories, which can oversimplify a more complex set of motivations and participants.",
+                "how_it_could_be_rephrased": "Emphasize the coexistence of multiple interpretations and motivations.",
+                "example_neutral_rewrite": "\"concerns about voting rights became intertwined with broader political debates, including claims of election fraud advanced by some participants\""
+            },
+            {
+                "quote": "\"There are people who are purely demanding a re-election\"",
+                "why_this_quote_matters": "The phrase can imply a clean division between legitimate and illegitimate participants, reducing the diversity of motivations present.",
+                "how_it_could_be_rephrased": "Recognize that participants may have varied priorities.",
+                "example_neutral_rewrite": "\"Some participants were focused primarily on calls for a re-election\""
+            }
+        ]
+    },
+    "symptom_4_attention_to_extreme_voices": {
+        "score_1_to_5": 4,
+        "justification": "A major theme of the article is the role of conspiracy theorists, extreme slogans, hate speech, and exclusionary behavior. Although the article often distinguishes these actors from the broader protest population, substantial attention is devoted to extreme elements.",
+        "evidence_and_rewrites": [
+            {
+                "quote": "\"prominent figures spreading election fraud theories took center stage\"",
+                "why_this_quote_matters": "The phrase foregrounds the most controversial actors, making them central to the reader's understanding of the protest.",
+                "how_it_could_be_rephrased": "Describe their visibility while clarifying that they were one part of a broader movement.",
+                "example_neutral_rewrite": "\"some prominent figures promoting election fraud claims became highly visible at the protest\""
+            },
+            {
+                "quote": "\"The 'ballot box blockade protest,' which carried a far-right and conspiracy theorist tone\"",
+                "why_this_quote_matters": "The description highlights the protest's most controversial characteristics and may encourage readers to associate the entire event with them.",
+                "how_it_could_be_rephrased": "Attribute the characterization rather than presenting it as the defining essence of the protest.",
+                "example_neutral_rewrite": "\"The protest was viewed by many observers as featuring far-right and conspiracy-oriented messages\""
+            },
+            {
+                "quote": "\"the space of anger, now consumed by extreme voices\"",
+                "why_this_quote_matters": "The phrase presents extreme participants as having overtaken the movement, emphasizing the most radical elements.",
+                "how_it_could_be_rephrased": "Use more precise language about influence rather than total dominance.",
+                "example_neutral_rewrite": "\"the protest space appeared increasingly influenced by more radical participants\""
+            }
+        ]
+    },
+    "symptom_5_exclusion_through_emotions": {
+        "score_1_to_5": 3,
+        "justification": "The article frequently uses emotionally charged language such as 'furious,' 'witch-hunt,' 'hate speech,' and 'physical threat.' These descriptions are tied to reported events rather than direct editorial condemnation, but they still contribute to emotional polarization.",
+        "evidence_and_rewrites": [
+            {
+                "quote": "\"They became furious.\"",
+                "why_this_quote_matters": "The wording emphasizes emotional escalation rather than focusing on the underlying grievance, encouraging readers to interpret events through anger.",
+                "how_it_could_be_rephrased": "Describe the reaction in a less emotionally loaded way.",
+                "example_neutral_rewrite": "\"They reacted with strong frustration.\""
+            },
+            {
+                "quote": "\"hate speech began pouring in\"",
+                "why_this_quote_matters": "The phrase conveys moral alarm and social exclusion, highlighting hostility within the discussion space.",
+                "how_it_could_be_rephrased": "Specify the behavior while reducing dramatic imagery.",
+                "example_neutral_rewrite": "\"hostile and derogatory comments became increasingly common\""
+            },
+            {
+                "quote": "\"Lee witnessed an actual witch-hunt\"",
+                "why_this_quote_matters": "The term 'witch-hunt' carries strong historical and moral connotations that intensify perceptions of persecution.",
+                "how_it_could_be_rephrased": "Describe the observed behavior directly rather than using a metaphor.",
+                "example_neutral_rewrite": "\"Lee witnessed participants aggressively targeting someone they believed held a different political view\""
+            }
+        ]
+    }
+}

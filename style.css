@@ -1,0 +1,178 @@
+:root {
+    --bg-color: #f8f9fa;
+    --panel-bg: #ffffff;
+    --text-color: #212529;
+    --border-color: #dee2e6;
+    
+    /* Unique colors per symptom (Ensuring visibility for HCI interventions) */
+    --s1-color: rgba(255, 107, 107, 0.3); /* Breakdown of Comms */
+    --s2-color: rgba(77, 171, 247, 0.3);  /* Discrediting Info */
+    --s3-color: rgba(151, 117, 250, 0.3); /* Erasure of Complex */
+    --s4-color: rgba(255, 192, 52, 0.3);  /* Extreme Voices */
+    --s5-color: rgba(32, 201, 151, 0.3);  /* Emotion Exclusion */
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    box-sizing: border-box;
+}
+
+header {
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+header h1 { 
+    margin: 0; 
+    font-size: 28px; 
+    font-weight: 800; 
+    color: #1a1a1a; 
+    letter-spacing: -0.5px;
+}
+header p { margin: 0; color: #6c757d; font-size: 14px; }
+
+/* Main layout: 2-column structure */
+.main-container {
+    display: flex;
+    gap: 20px;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Left: News article body section */
+.article-panel {
+    flex: 1.2;
+    background: var(--panel-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 24px;
+    overflow-y: auto;
+    line-height: 1.8;
+    font-size: 16px;
+    position: relative;
+}
+
+/* Right: Dashboard analysis section */
+.dashboard-panel {
+    flex: 0.8;
+    background: var(--panel-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Model Selector Layout styles */
+.model-selector {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+.model-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px solid var(--border-color);
+    background-color: #f1f3f5;
+    color: #495057;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.model-btn:hover {
+    background-color: #e9ecef;
+}
+
+.model-btn.active {
+    background-color: #212529;
+    color: #ffffff;
+    border-color: #212529;
+}
+
+/* Highlight styles */
+.hl {
+    cursor: pointer;
+    border-bottom: 2px transparent dashed;
+    transition: all 0.2s ease;
+    padding: 2px 0;
+}
+.hl:hover {
+    border-bottom-color: #333;
+    filter: brightness(0.95);
+}
+.hl-s1 { background-color: var(--s1-color); }
+.hl-s2 { background-color: var(--s2-color); }
+.hl-s3 { background-color: var(--s3-color); }
+.hl-s4 { background-color: var(--s4-color); }
+.hl-s5 { background-color: var(--s5-color); }
+
+/* Custom tooltip card */
+.intervention-card {
+    background: #fff;
+    border-left: 4px solid #333;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 15px;
+    display: none;
+}
+.intervention-card h4 { margin: 0 0 8px 0; font-size: 14px; color: #333; }
+.intervention-card .original { font-style: italic; color: #666; font-size: 13px; margin-bottom: 8px; background: #f1f3f5; padding: 6px; border-radius: 4px; }
+.intervention-card .rewrite { color: #2b8a3e; font-weight: bold; font-size: 14px; background: #ebfbee; padding: 8px; border-radius: 4px; white-space: pre-line; }
+
+/* Scoreboard components */
+.summary-box {
+    background: #f1f3f5;
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.summary-box h3 { margin: 0 0 5px 0; font-size: 16px; }
+
+.symptom-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 13px;
+}
+.symptom-badge {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 6px;
+}
+.score-bar-bg {
+    width: 80px;
+    height: 8px;
+    background: #e9ecef;
+    border-radius: 4px;
+    overflow: hidden;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+.score-bar-fill {
+    height: 100%;
+    background: #495057;
+}

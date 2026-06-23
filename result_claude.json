@@ -1,0 +1,76 @@
+{
+  "overall_summary": "This article reports on protests in South Korea following a ballot shortage during local elections, focusing on young participants caught between legitimate grievances and far-right conspiracy theorists. The polarization symptoms present are mostly low to moderate: the article actively tries to distinguish between ordinary protesters and fringe extremists, and gives voice to multiple perspectives. The main polarization risks come from emotionally charged labels ('far-right,' 'spies,' 'witch-hunt') and some tendency to let extreme protest dynamics dominate the narrative frame.",
+  "critical_reading_points": "Readers should be aware that terms like 'far-right' and 'election fraud conspiracy theories' are used as categorical labels that may flatten distinctions between different conservative viewpoints. The article sympathetically centers the frustration of moderate youth while framing extreme voices as an encroaching threat, which, while grounded in reported events, subtly casts the protest space as dangerous rather than contested. Be cautious of the emotional weight carried by phrases like 'witch-hunt' and 'physical threat,' which are vivid but come from individual testimonies and may not represent the overall protest atmosphere. The article does try to preserve complexity, but readers should seek additional sources to understand the full range of perspectives among protesters.",
+  "symptom_1_breakdown_of_communication": {
+    "score_1_to_5": 2,
+    "justification": "The article does not itself treat any side as wholly illegitimate or refuse to engage with their arguments. It actually emphasizes the desire of moderate youth for a space for 'serious discussion.' However, some quoted voices imply that the protest space made dialogue physically unsafe, which incidentally signals communication breakdown without the article endorsing that view.",
+    "evidence_and_rewrites": [
+      {
+        "quote": "I realized that voicing a different opinion here could pose an actual physical threat.",
+        "why_this_quote_matters": "This testimony frames the protest environment as one where dissent is not just unwelcome but dangerous, implying a total breakdown of legitimate dialogue within the movement. Readers may generalize this from one witness account to the entire protest.",
+        "how_it_could_be_rephrased": "By attributing the claim clearly to one person's experience at one moment, and noting it was not universally observed, the text could avoid suggesting the entire space had become hostile to debate.",
+        "example_neutral_rewrite": "Lee described one incident on the night of the 7th in which a participant was pushed out by others who questioned their affiliation, saying it made him feel that expressing a dissenting view carried personal risk at that moment."
+      }
+    ]
+  },
+  "symptom_2_discrediting_information": {
+    "score_1_to_5": 2,
+    "justification": "The article does not systematically dismiss any side's information sources as fake or politically contaminated. It does implicitly treat 'election fraud conspiracy theories' as fringe and illegitimate, but this is done by describing protest dynamics rather than by actively discrediting evidence. The framing assumes these theories are without merit without engaging with any specific claims, which is a mild form of this symptom.",
+    "evidence_and_rewrites": [
+      {
+        "quote": "prominent figures spreading election fraud theories took center stage",
+        "why_this_quote_matters": "Calling these 'theories' without any qualification or engagement with their content signals to readers that these claims are unworthy of examination. While they may indeed be unfounded, the phrasing treats dismissal as self-evident rather than demonstrated.",
+        "how_it_could_be_rephrased": "Adding a brief qualifier — such as noting that election authorities have not confirmed irregularities, or that the claims remain disputed — would acknowledge the claims exist in a contested space rather than treating their dismissal as obvious.",
+        "example_neutral_rewrite": "Prominent figures who alleged irregularities in the election took center stage, promoting claims that election authorities and mainstream observers have not substantiated."
+      }
+    ]
+  },
+  "symptom_3_erasure_of_complexities": {
+    "score_1_to_5": 3,
+    "justification": "The article makes a genuine effort to show complexity — distinguishing conservative youth, apolitical youth, progressive youth, and far-right activists. However, the overall framing still tends toward a binary of 'legitimate moderate anger' versus 'far-right conspiracy hijacking,' which somewhat erases the range of motivations within the conservative camp and the varied reasons people accept or reject re-election demands.",
+    "evidence_and_rewrites": [
+      {
+        "quote": "this 'chaotic square,' where common-sense outrage over the infringement of voting rights is entangled with the far-right political circles' desire to use it as fuel for election fraud conspiracy theories",
+        "why_this_quote_matters": "This framing creates a clean binary: on one side, 'common-sense outrage' (legitimate), and on the other, 'far-right political circles' exploiting it (illegitimate). This erases the possibility that some conservative participants may genuinely believe both in procedural unfairness and in broader electoral concerns without being manipulative actors.",
+        "how_it_could_be_rephrased": "By replacing the binary opposition with a spectrum description — acknowledging that motivations among protesters varied widely and overlapped in complex ways — the sentence would better reflect the diversity within the movement.",
+        "example_neutral_rewrite": "This protest space brought together a wide range of participants: some focused solely on the ballot shortage and voting rights, others who also raised questions about broader electoral integrity, and some who promoted theories of deliberate fraud — with considerable overlap and tension among these groups."
+      },
+      {
+        "quote": "There are people who are purely demanding a re-election, and it felt frustrating that the coverage focused so much on those demanding an election fraud investigation or the reinstatement of the former president.",
+        "why_this_quote_matters": "The word 'purely' implicitly elevates one set of demands as clean and principled while the others are framed as politically contaminated. This reproduces a binary inside the quoted voice without the article challenging or contextualizing it.",
+        "how_it_could_be_rephrased": "Retaining the quote but adding brief journalistic context — noting that many participants held overlapping demands — would prevent the binary from being taken as an accurate map of the protest.",
+        "example_neutral_rewrite": "Jung said she felt the media coverage overrepresented those calling for an election fraud investigation or the former president's reinstatement, at the expense of participants who were focused specifically on the ballot shortage and the possibility of a re-run."
+      }
+    ]
+  },
+  "symptom_4_attention_to_extreme_voices": {
+    "score_1_to_5": 3,
+    "justification": "The article is somewhat self-aware about this dynamic — it explicitly reports how the protest shifted from moderate to more extreme voices over time, and quotes participants who were troubled by this. However, the narrative gives considerable space to extreme incidents (the 'spy' hunts, unauthorized baggage searches, witch-hunt scenes), which risks making fringe behavior appear more representative than it may have been.",
+    "evidence_and_rewrites": [
+      {
+        "quote": "the protests spiral out of control—including unauthorized searches of personal belongings of youth handball players",
+        "why_this_quote_matters": "This specific incident involving handball players' belongings is striking and memorable, but its inclusion without context about how widespread or isolated it was allows readers to treat it as characteristic of the protest rather than as an exceptional event.",
+        "how_it_could_be_rephrased": "Adding a brief note on how representative this incident was — or whether it was an outlier — would prevent readers from using it to characterize the entire protest movement.",
+        "example_neutral_rewrite": "Among the reported incidents as protests grew more disorganized, some participants were said to have conducted unauthorized checks of personal belongings of youth handball players at the venue — an episode that drew particular criticism but whose frequency among the broader crowd was unclear."
+      },
+      {
+        "quote": "those who tried to restrain this at the scene were branded as 'spies (fracas)'",
+        "why_this_quote_matters": "The 'spy' labeling is a vivid and alarming detail. Without information on how many people used this tactic or how it was received, readers may assume it was widespread, amplifying the perceived extremism of the protest.",
+        "how_it_could_be_rephrased": "Specifying that this was a behavior observed among a subset of participants, rather than presenting it as a general feature of the protest, would reduce the implied scale of this extreme dynamic.",
+        "example_neutral_rewrite": "Some participants who tried to moderate extreme slogans reported being accused by others of being infiltrators or provocateurs — a dynamic that deterred some from attending."
+      }
+    ]
+  },
+  "symptom_5_exclusion_through_emotions": {
+    "score_1_to_5": 2,
+    "justification": "The article uses emotionally resonant language — 'common sense had collapsed,' 'witch-hunt,' 'furious' — but these largely reflect reported emotional states of sources rather than the article's own editorial voice. The piece does not morally shame or demonize any group as enemies or traitors. The emotional framing is primarily used to explain and humanize participants' motivations, not to incite contempt toward an outgroup.",
+    "evidence_and_rewrites": [
+      {
+        "quote": "lost sleep over the thought that 'common sense had collapsed'",
+        "why_this_quote_matters": "The phrase 'common sense had collapsed' is a strong moral and epistemic claim. Placed at the very opening of the article and attributed sympathetically, it sets an emotional baseline for the reader that frames the opposing forces as having violated something fundamental — without defining what 'common sense' means or who holds it.",
+        "how_it_could_be_rephrased": "Keeping the quote but grounding it more clearly as one individual's subjective reaction, rather than as an objective description of events, would reduce its emotional priming effect on the reader.",
+        "example_neutral_rewrite": "Song (25), distressed by what he described as a collapse of basic procedural norms, made his way to Olympic Park at 2 a.m. on the 6th."
+      }
+    ]
+  }
+}

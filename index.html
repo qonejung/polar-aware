@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructive Polarization Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>PolarAware</h1>
+    </header>
+
+    <div class="main-container">
+        <div class="article-panel" id="article-container">
+            <h2 id="article-title">Loading Article...</h2>
+            <div id="article-body"></div>
+        </div>
+
+        <div class="dashboard-panel">
+            <div class="model-selector">
+                <button class="model-btn active" data-model="chatgpt">ChatGPT</button>
+                <button class="model-btn" data-model="gemini">Gemini</button>
+                <button class="model-btn" data-model="claude">Claude</button>
+            </div>
+
+            <div class="summary-box">
+                <h3>📊 Overall Status</h3>
+                <p id="overall-summary">Loading data...</p>
+                <strong style="color: #d9480f;">⚠️ Critical Reading Points:</strong> <span id="overall-strategy"></span>
+            </div>
+
+            <h3>🔍 Symptoms Severity Score</h3>
+            <div id="symptoms-list" style="display: flex; flex-direction: column; gap: 0px;"></div>
+
+            <div class="intervention-card" id="intervention-card">
+                <h4 id="card-title">🚨 Polarization Symptoms & Critical Reading Guide for the Selected Sentence</h4>
+                <div class="original" id="card-original"></div>
+                <div style="font-size: 12px; margin-bottom: 6px; color: #495057;">💡 <b>Why it matters:</b> <br><span id="card-why" style="display:inline-block; margin-top:2px;"></span></div>
+                <div style="font-size: 12px; margin-bottom: 10px; color: #495057;">🛠️ <b>How it could be rephrased:</b> <br><span id="card-guide" style="display:inline-block; margin-top:2px;"></span></div>
+                <div class="rewrite" id="card-rewrite"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

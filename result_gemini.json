@@ -1,0 +1,70 @@
+{
+    "overall_summary": "The article portrays a complex political landscape with a moderate level of destructive polarization overall. It primarily focuses on the tensions between regular young voters demanding procedural fairness and far-right elements trying to co-opt their movement, while also highlighting how external labeling pushed moderate participants to further anger. While it exposes polarizing behaviors like witch-hunts and labeling, its primary narrative structure seeks to deconstruct a simple binary rather than aggressively build one.",
+    "critical_reading_points": "Readers should remain cautious of the sweeping labels used by the subjects and media, such as 'far-right election deniers', which collapse ideological diversity into hostile categories. Additionally, be mindful of how the text describes the 'collapse of common sense' and emotional reactions like 'enraged,' which prioritize heightened emotional states over systematic breakdowns of the local election infrastructure. Focus on separating the documented procedural error from the subsequent political labels applied by different factions.",
+    "symptom_1_breakdown_of_communication": {
+        "score_1_to_5": 3,
+        "justification": "The article details a moderate breakdown of communication within the protest space, where dissenting opinions are treated as completely illegitimate or malicious, though the journalist describes this breakdown critically rather than promoting it.",
+        "evidence_and_rewrites": [
+            {
+                "quote": "with people asking, 'Who are you to limit our slogans?'",
+                "why_this_quote_matters": "This quote triggers polarization by showing a refusal to compromise or engage in civil debate over the direction and framing of the protest, signaling that moderate boundaries are entirely unwelcome.",
+                "how_it_could_be_rephrased": "By framing the quote within a discussion about differing strategic goals for the protest rather than a hostile challenge to authority.",
+                "example_neutral_rewrite": "with some participants questioning the authority of others to restrict the themes of the gathering."
+            }
+        ]
+    },
+    "symptom_2_discrediting_information": {
+        "score_1_to_5": 2,
+        "justification": "The discrediting of information is present but weak in the narrative text itself; it is primarily referenced through the mention of 'election fraud conspiracy theories' circulating among certain factions at the site.",
+        "evidence_and_rewrites": [
+            {
+                "quote": "where common-sense outrage over the infringement of voting rights is entangled with the far-right political circles' desire to use it as fuel for election fraud conspiracy theories",
+                "why_this_quote_matters": "Using the loaded term 'conspiracy theories' explicitly dismisses the counter-arguments of the opposing political circle as completely illegitimate and contaminated information without analyzing their specific claims.",
+                "how_it_could_be_rephrased": "By shifting the focus to unverified claims regarding the election system rather than using a highly charged psychological dismissive label.",
+                "example_neutral_rewrite": "where public frustration over voting rights overlaps with unverified claims from conservative groups regarding broader systemic irregularities."
+            }
+        ]
+    },
+    "symptom_3_erasure_of_complexities": {
+        "score_1_to_5": 3,
+        "justification": "The article outlines how political circles and media reduced a complex, multi-faceted protest into an absolute binary, labeling all participants as 'far-right,' though the text itself works to reveal the hidden complexities within the crowd.",
+        "evidence_and_rewrites": [
+            {
+                "quote": "The political circles and media, which initially viewed their anger solely as a far-right protest, also became the driving force attracting new participants.",
+                "why_this_quote_matters": "This highlights a structural binary ('us vs. them' / mainstream vs. far-right) applied by external actors, which oversimplifies the diverse motives of the citizens and drives further alienation.",
+                "how_it_could_be_rephrased": "By substituting the absolute 'solely' and specifying that observers categorized the event based on its most vocal participants rather than a totalizing label.",
+                "example_neutral_rewrite": "Initial depictions by political figures and media outlets often characterized the demonstrations as right-wing events, which motivated additional citizens to join in protest of that characterization."
+            }
+        ]
+    },
+    "symptom_4_attention_to_extreme_voices": {
+        "score_1_to_5": 4,
+        "justification": "This symptom strongly shapes the framing. The text highlights how prominent figures spreading fraud theories took center stage, drawing outsized media and political attention, which ultimately alienated the moderate and progressive youth who wanted a mainstream focus on ballot shortages.",
+        "evidence_and_rewrites": [
+            {
+                "quote": "prominent figures spreading election fraud theories took center stage, and their supporters gathered.",
+                "why_this_quote_matters": "It underscores how the actions of a radical fringe are given maximum visibility, altering the public perception of the entire gathering and crowding out moderate viewpoints.",
+                "how_it_could_be_rephrased": "By clarifying that these specific figures represented one faction among the attendees rather than implying they naturally dominated the entire event.",
+                "example_neutral_rewrite": "activists focusing on broader election irregularities organized a prominent gathering alongside local voters."
+            }
+        ]
+    },
+    "symptom_5_exclusion_through_emotions": {
+        "score_1_to_5": 4,
+        "justification": "The symptom is strong as the article directly documents severe emotional exclusion, including 'witch-hunts' and branding moderate or progressive participants with treasonous labels like 'spies' to socially and physically drive them out.",
+        "evidence_and_rewrites": [
+            {
+                "quote": "It was due to the fear that he might be 'hunted down as a spy (fracas).'",
+                "why_this_quote_matters": "The word 'hunted' and the label 'spy' trigger extreme fear and moral exclusion, transforming a public political space into a high-stakes, physically dangerous zone for anyone holding a different opinion.",
+                "how_it_could_be_rephrased": "By replacing the highly charged, aggressive vocabulary with a description of the social pressure and risk of public accusation.",
+                "example_neutral_rewrite": "Due to concerns that he would be publicly accused of acting in bad faith or representing opposing political interests."
+            },
+            {
+                "quote": "I was shocked to see some participants harshly pushing another person out, saying, 'You’re from Daejinyeon (Korean Federation of Progressive University Students), right? Get out.'",
+                "why_this_quote_matters": "This quote illustrates literal social and physical exclusion based purely on partisan affiliation, generating intense tribal polarization in the reader's mind by showing total intolerance for the 'out-group.'",
+                "how_it_could_be_rephrased": "By removing the aggressive dialogue and framing it as a strict enforcement of political alignment by certain factions at the rally.",
+                "example_neutral_rewrite": "Some rally participants actively discouraged individuals associated with progressive student organizations from participating in the event."
+            }
+        ]
+    }
+}
